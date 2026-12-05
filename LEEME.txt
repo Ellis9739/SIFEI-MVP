@@ -1,0 +1,44 @@
+SIFEI · Código corregido y organizado
+
+ARCHIVOS
+- index.html: estructura principal de la página.
+- styles.css: colores, tamaños, distribución y adaptación a móvil.
+- app.js: datos de demostración, inicio de sesión, roles y funciones.
+
+CÓMO INSTALAR
+1. Cierra la pestaña del proyecto en el navegador.
+2. Haz una copia de seguridad de tus archivos actuales.
+3. Descomprime este ZIP.
+4. Copia index.html, styles.css y app.js a la carpeta raíz del proyecto y reemplaza los anteriores.
+5. Comprueba que los tres archivos estén en la misma carpeta.
+6. En Visual Studio Code, abre index.html con Live Server.
+7. Recarga el navegador con Ctrl + F5.
+
+ACCESO DE PRUEBA
+- Usuario: tesorero | Contraseña: 1234
+- Usuario: pastor | Contraseña: 1234
+- Usuario: admin | Contraseña: 1234
+También puedes usar tesorero@iglesia.org, pastor@iglesia.org o admin@iglesia.org.
+
+QUÉ SE CORRIGIÓ
+- Error al convertir el rol interno en el nombre visible: ahora el acceso conserva la clave 'tesorero', 'pastor' o 'admin'.
+- La pantalla de inicio ahora ocupa todo el ancho y no deja el espacio del menú lateral.
+- Se fuerza una apariencia clara para evitar que el navegador aplique colores oscuros a los campos.
+- Se añadieron comentarios y secciones en app.js para facilitar su lectura.
+
+CÓMO ESTÁ ORGANIZADO app.js
+1. CONFIGURACIÓN Y DATOS INICIALES: roles, límites y datos de prueba.
+2. FUNCIONES AUXILIARES: guardar, buscar fondos, calcular saldos y mostrar mensajes.
+3. PANTALLAS: inicio de sesión, panel, movimientos y fondos.
+4. RENDERIZADO: decide qué pantalla debe aparecer.
+5. EVENTOS: acciones de botones y envío de formularios.
+
+IMPORTANTE
+Este es un prototipo académico de frontend. Los datos se guardan en localStorage del navegador; no hay servidor ni base de datos real.
+En egresos se valida el tipo y tamaño del comprobante, pero esta versión solo guarda el nombre del archivo, no el archivo en un servidor.
+El bloqueo de 5 intentos fallidos durante 15 minutos es una demostración local, no una protección de autenticación de producción.
+
+SI YA HICISTE MUCHOS INTENTOS FALLIDOS
+El prototipo puede bloquear temporalmente el acceso. Espera 15 minutos o, para reiniciar los datos de demostración, abre las herramientas del navegador (F12 > Console) y ejecuta:
+localStorage.removeItem('bloqueo');
+Luego recarga con Ctrl + F5.
